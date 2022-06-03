@@ -49,6 +49,7 @@ https://drive.google.com/file/d/1g1mvvW3z0lzhiRX6j2fc7GMmr_0oEomu/view?usp=shari
 
 ## Архитектура приложения и выбор СУБД
 
+
 ## Рекомендации к использованию репликации
 ## Рекомендации к резервированию
 
