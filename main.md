@@ -77,7 +77,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 
 </html>
 
-[Репликация](https://drive.google.com/uc?export=view&id=1DKiRckdg-vIUx3ipRoqmDp_V5mtlUzlp)
+[Репликация](https://drive.google.com/uc?export=view&id=1DKiRckdg-vIUx3ipRoqmDp_V5mtlUzlp)</br>
 ![Репликация](https://drive.google.com/uc?export=view&id=1DKiRckdg-vIUx3ipRoqmDp_V5mtlUzlp)
 
 
