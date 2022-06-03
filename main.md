@@ -60,6 +60,26 @@ question | Вопрос из опроса
 
 
 ## Рекомендации к использованию репликации
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<style>
+</style>
+</head>
+<body link="#0563C1" vlink="#954F72">
+Исходя из расчета нагрузки и типа распределения запросов на базу (чтение 60%, запись 40%) необходимо Multimaster решение с 2 активными мастерами.     
+Для построения сложных аналитических отчетов добавим еще один сервер реплику. В итоге получаем 3 сервера (multimaster with one slave).
+</body>
+
+</html>
+
+
 ![Репликация](https://drive.google.com/uc?export=view&id=1DKiRckdg-vIUx3ipRoqmDp_V5mtlUzlp)
 
 
