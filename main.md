@@ -43,10 +43,7 @@ question | Вопрос из опроса
 </body>
 </html>
 
-![Диаграмма классов](https://drive.google.com/file/d/1g1mvvW3z0lzhiRX6j2fc7GMmr_0oEomu/view?usp=sharing)
-![](https://drive.google.com/file/d/1g1mvvW3z0lzhiRX6j2fc7GMmr_0oEomu/view?usp=sharing)
-https://drive.google.com/file/d/1g1mvvW3z0lzhiRX6j2fc7GMmr_0oEomu/view?usp=sharing
-[111](https://drive.google.com/file/d/1g1mvvW3z0lzhiRX6j2fc7GMmr_0oEomu/view?usp=sharing)
+[Диаграмма классов](https://drive.google.com/file/d/1g1mvvW3z0lzhiRX6j2fc7GMmr_0oEomu/view?usp=sharing)
 
 ## Архитектура приложения и выбор СУБД
 
