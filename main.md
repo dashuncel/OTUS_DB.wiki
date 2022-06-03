@@ -19,6 +19,8 @@
 
 ![Диаграмма классов](https://drive.google.com/file/d/1g1mvvW3z0lzhiRX6j2fc7GMmr_0oEomu/view?usp=sharing)
 
+https://drive.google.com/file/d/1g1mvvW3z0lzhiRX6j2fc7GMmr_0oEomu/view?usp=sharing
+
 ## Архитектура приложения
 ## Рекомендации к использованию репликации
 ## Рекомендации к резервированию
