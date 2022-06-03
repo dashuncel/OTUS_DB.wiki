@@ -69,8 +69,6 @@ xmlns="http://www.w3.org/TR/REC-html40">
 
 <meta name=ProgId content=Excel.Sheet>
 <meta name=Generator content="Microsoft Excel 15">
-<style>
-</style>
 </head>
 <body link="#0563C1" vlink="#954F72">
 Исходя из расчета нагрузки и типа распределения запросов на базу (чтение 60%, запись 40%) необходимо Multimaster решение с 2 активными мастерами.     
