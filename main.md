@@ -60,6 +60,7 @@ question | Вопрос из опроса
 
 
 ## Рекомендации к использованию репликации
+![Репликация](https://drive.google.com/uc?export=view&id=1DKiRckdg-vIUx3ipRoqmDp_V5mtlUzlp)
 
 
 ## Рекомендации к резервированию
