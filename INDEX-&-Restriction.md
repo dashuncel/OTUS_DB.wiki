@@ -48,9 +48,9 @@
 <body>
 <!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-90dd09a4-7fff-196c-943a-d4bd3ce33491"><div dir="ltr" style="margin-left:-8.25pt;" align="left">
 
-№ | Таблица | Индексы | Кардинальность полей
+№ | Таблица | Индексы | Поля с низкой кардинальностью
 -- | -- | -- | --
-1 | person | idx_primary_person (idperson) <br/>idx_names (last-name + first-name + patronymic) <br/>idx_birthdate (birthdate) <br/> | gender = 2Остальные поля  <= N
+1 | person | idx_primary_person (idperson) <br/>idx_names (last-name + first-name + patronymic) <br/>idx_birthdate (birthdate) <br/> | gender = 2 <br/> 
 2 | pupil | idx_primary_pupil (idpupil) <br/>idx_people (idperson) <br/> |  
 3 | teacher | idx_primary_teacher (idteacher)  <br/>idx_people (idperson)  <br/> |  
 4 | parent | idx_primary_parent (idparent)  <br/>idx_people (idperson)  <br/> |  
