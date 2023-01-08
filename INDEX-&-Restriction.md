@@ -35,9 +35,9 @@
 <h2>Схема данных и внешние ключи</h2>
 
 <br/>
-![Схема](https://drive.google.com/uc?export=view&id=1JCzJf4oemf06Je7WNPzh1yTWBKGoyAE7) 
+![Схема](https://drive.google.com/uc?export=view&id=1JCzJf4oemf06Je7WNPzh1yTWBKGoyAE7) <br/>
+![Схема](https://drive.google.com/uc?export=view&id=1JCzJf4oemf06Je7WNPzh1yTWBKGoyAE7) <br/>
 <br/>
-
 
 <h2>Индексы</h2>
 
