@@ -35,12 +35,37 @@
 <h2>Схема данных и внешние ключи</h2>
 
 <br/>
+
 ![Схема](https://drive.google.com/uc?export=view&id=1JCzJf4oemf06Je7WNPzh1yTWBKGoyAE7) <br/>
+
 ![Схема](https://drive.google.com/uc?export=view&id=1JCzJf4oemf06Je7WNPzh1yTWBKGoyAE7) <br/>
+
 <br/>
 
 <h2>Индексы</h2>
 
+<div dir="ltr" style="margin-left:-8.25pt;" align="left">
+№ | Таблица | Индексы | Кардинальность полей
+-- | -- | -- | --
+1 | person | idx_primary_person (idperson) <br/>idx_names (last-name + first-name + patronymic) <br/>idx_birthdate (birthdate) <br/> | gender = 2Остальные поля  <= N
+2 | pupil | idx_primary_pupil (idpupil) <br/>idx_people (idperson) <br/> |  
+3 | teacher | idx_primary_teacher (idteacher)  <br/>idx_people (idperson)  <br/> |  
+4 | parent | idx_primary_parent (idparent)  <br/>idx_people (idperson)  <br/> |  
+5 | manager | idx_primary_manager (idmanager)  <br/>idx_people (idperson)  <br/> |  
+6 | pupil_order | idx_primary (idmanager)  <br/>idx_people (idperson)  <br/> |  
+7 | supply | idx_primary_supply (idsupply)  <br/> |  
+8 | pupil_payment | idx_primary_payment (idpayment)  <br/> |  
+9 | lesson | idx_primary_lesson (idlesson)  <br/>idx_group (idgroup + lessondate)  <br/>idx_teache (idteacher)  <br/> |  
+10 | homework | idx_primary_homework (idhomework)  <br/> |  
+11 | group | idx_primary_group (idgroup)  <br/> | iddepartment  [20..100] (соответствует кол-ву факультетов школы)
+12 | group_pupil | idx_primary_grpupil (idgrppupil)  <br/> |  
+13 | department | idx_primary_department (iddepartment)  <br/> |  
+14 | person_photo | idx_primary_photo (idphoto)  <br/> |  
+15 | person_address | idx_primary_address (idaddress)idx_region (town) | region = 80town > 1000street > 10000
+16 | pupil_diploms | idx_primary_diploms (iddiploms) |  
+17 | person_card | idx_primary_card (idcard)  <br/> |  
+18 | teacher_depart | idx_primary_tdep (idteacher_depart)  <br/> | iddepartment  [20..100] (соответствует кол-ву факультетов школы)
+</div>
 
 </body>
 </html>
