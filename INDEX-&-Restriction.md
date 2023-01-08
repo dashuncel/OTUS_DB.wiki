@@ -3,6 +3,7 @@
 <html>
 <body>
 <!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-3958a238-7fff-5f2d-72eb-1456cfa82952"><div dir="ltr" style="margin-left:0pt;" align="left">
+<h2>Запросы и ограничения</h2>
 <p>
 * В таблице указаны только триггерные ограничения. FK/check/Not null/Unique/PK и т.п. описаны на схеме данных ниже.
  
@@ -31,7 +32,11 @@
 
 </div></b><!--EndFragment-->
 
+<h2>Схема данных и внешние ключи</h2>
 ![Схема](https://drive.google.com/uc?export=view&id=1JCzJf4oemf06Je7WNPzh1yTWBKGoyAE7)
+
+<h2>Индексы</h2>
+
 
 </body>
 </html>
