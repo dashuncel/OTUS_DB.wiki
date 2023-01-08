@@ -30,5 +30,8 @@
 18 | teacher_depart | Квалификация преподавателя | * SL-18.1 Компетенции преподавателей  <br/>* SL-18.2 Преподаватели без нагрузки с учетом компетенций  <br/> |  
 
 </div></b><!--EndFragment-->
+
+![Схема](https://drive.google.com/file/d/1JCzJf4oemf06Je7WNPzh1yTWBKGoyAE7/view?usp=sharing)
+
 </body>
 </html>
