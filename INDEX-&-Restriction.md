@@ -31,7 +31,7 @@
 
 </div></b><!--EndFragment-->
 
-![Схема](https://drive.google.com/file/d/1JCzJf4oemf06Je7WNPzh1yTWBKGoyAE7/view?usp=sharing)
+![Схема](https://drive.google.com/uc?export=view&id=1JCzJf4oemf06Je7WNPzh1yTWBKGoyAE7)
 
 </body>
 </html>
