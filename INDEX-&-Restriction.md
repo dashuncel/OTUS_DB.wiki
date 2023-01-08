@@ -64,7 +64,7 @@
 12 | group_pupil | idx_primary_grpupil (idgrppupil)  <br/> |  
 13 | department | idx_primary_department (iddepartment)  <br/> |  
 14 | person_photo | idx_primary_photo (idphoto)  <br/> |  
-15 | person_address | idx_primary_address (idaddress)idx_region (town) | region = 80town > 1000street > 10000
+15 | person_address | idx_primary_address (idaddress)<br/> idx_region (town) | region = 80town > 1000street > 10000
 16 | pupil_diploms | idx_primary_diploms (iddiploms) |  
 17 | person_card | idx_primary_card (idcard)  <br/> |  
 18 | teacher_depart | idx_primary_tdep (idteacher_depart)  <br/> | iddepartment  [20..100] (соответствует кол-ву факультетов школы)
