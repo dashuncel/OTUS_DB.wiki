@@ -44,7 +44,10 @@
 
 <h2>Индексы</h2>
 
-<div dir="ltr" style="margin-left:-8.25pt;" align="left">
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-90dd09a4-7fff-196c-943a-d4bd3ce33491"><div dir="ltr" style="margin-left:-8.25pt;" align="left">
+
 № | Таблица | Индексы | Кардинальность полей
 -- | -- | -- | --
 1 | person | idx_primary_person (idperson) <br/>idx_names (last-name + first-name + patronymic) <br/>idx_birthdate (birthdate) <br/> | gender = 2Остальные поля  <= N
@@ -65,7 +68,10 @@
 16 | pupil_diploms | idx_primary_diploms (iddiploms) |  
 17 | person_card | idx_primary_card (idcard)  <br/> |  
 18 | teacher_depart | idx_primary_tdep (idteacher_depart)  <br/> | iddepartment  [20..100] (соответствует кол-ву факультетов школы)
-</div>
+
+</div><br /></b><!--EndFragment-->
+</body>
+</html>
 
 </body>
 </html>
